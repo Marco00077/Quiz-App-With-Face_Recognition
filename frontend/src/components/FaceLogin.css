@@ -1,0 +1,223 @@
+/* Face Login Container */
+.face-login-container {
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+/* Idle State */
+.face-login-idle {
+  text-align: center;
+  width: 100%;
+}
+
+.face-icon {
+  font-size: 4rem;
+  color: #00d4ff;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.8);
+}
+
+.face-login-idle h3 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.face-login-idle p {
+  color: #aaaaaa;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Camera View */
+.face-login-camera {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.video-feed {
+  width: 100%;
+  max-width: 400px;
+  max-height: 300px;
+  border-radius: 16px;
+  border: 3px solid rgba(0, 212, 255, 0.5);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+.face-overlay {
+  display: none;
+}
+
+.camera-message {
+  color: #00d4ff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  margin: 0.5rem 0;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 212, 255, 0.1);
+  border-radius: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.camera-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  justify-content: center;
+}
+
+/* Processing State */
+.face-login-processing {
+  text-align: center;
+  width: 100%;
+}
+
+.processing-spinner {
+  width: 60px;
+  height: 60px;
+  border: 5px solid rgba(0, 212, 255, 0.2);
+  border-top-color: #00d4ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1.5rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.processing-message {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Success State */
+.face-login-success {
+  text-align: center;
+  width: 100%;
+}
+
+.success-check {
+  font-size: 4rem;
+  color: #00ff88;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 20px rgba(0, 255, 136, 0.8);
+  animation: scaleIn 0.5s ease-out;
+}
+
+.success-message {
+  color: #00ff88;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Error State */
+.face-login-error {
+  text-align: center;
+  width: 100%;
+}
+
+.error-icon {
+  font-size: 4rem;
+  color: #ff3366;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 20px rgba(255, 51, 102, 0.8);
+  animation: shake 0.5s ease-in-out;
+}
+
+.error-message {
+  color: #ff3366;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Face Buttons */
+.face-btn {
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.face-btn.primary {
+  background: linear-gradient(135deg, #00d4ff, #0099cc);
+  color: #0f0f1e;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+}
+
+.face-btn.primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.6);
+}
+
+.face-btn.secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.face-btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Animations */
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .video-feed {
+    max-width: 100%;
+  }
+
+  .camera-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .face-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

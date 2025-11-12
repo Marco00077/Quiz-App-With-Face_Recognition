@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "marco",
+      "password": "marco123",
+      "role": "user"
+    },
+    {
+      "id": 2,
+      "username": "test",
+      "password": "test123",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "username": "Aadi",
+      "password": "7830",
+      "role": "user",
+      "faceRegistered": true
+    }
+  ]
+}

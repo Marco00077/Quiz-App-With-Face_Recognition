@@ -1,0 +1,325 @@
+/* Home Page Styles - Gaming Theme */
+.welcome-section {
+  text-align: center;
+  padding: 3rem 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Face Registration Banner */
+.face-registration-banner {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(255, 107, 53, 0.1));
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  animation: slideUp 0.5s ease-out;
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.banner-content > i {
+  font-size: 3rem;
+  color: #00d4ff;
+  text-shadow: 0 0 15px rgba(0, 212, 255, 0.8);
+}
+
+.banner-text {
+  flex: 1;
+  text-align: left;
+  min-width: 200px;
+}
+
+.banner-text h3 {
+  color: #00d4ff;
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.banner-text p {
+  color: #aaaaaa;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.register-face-btn {
+  padding: 0.9rem 2rem;
+  background: linear-gradient(135deg, #00d4ff, #0099cc);
+  color: #0f0f1e;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+}
+
+.register-face-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.6);
+}
+
+.register-face-btn i {
+  font-size: 1.2rem;
+}
+
+/* Face Registered Banner */
+.face-registered-banner {
+  background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(0, 212, 255, 0.1));
+  border: 2px solid rgba(0, 255, 136, 0.3);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  animation: slideUp 0.5s ease-out;
+}
+
+.face-registered-banner .banner-content > i {
+  color: #00ff88;
+  text-shadow: 0 0 15px rgba(0, 255, 136, 0.8);
+}
+
+.delete-face-btn {
+  padding: 0.9rem 2rem;
+  background: linear-gradient(135deg, #ff3366, #ff6b35);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 20px rgba(255, 51, 102, 0.4);
+}
+
+.delete-face-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 30px rgba(255, 51, 102, 0.6);
+}
+
+.delete-face-btn i {
+  font-size: 1.2rem;
+}
+
+.welcome-section h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #00d4ff;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 
+    0 0 10px rgba(0, 212, 255, 0.8),
+    0 0 20px rgba(0, 212, 255, 0.6);
+  animation: fadeIn 0.8s ease-out;
+  position: relative;
+}
+
+.welcome-section h1::before {
+  content: '⚡';
+  position: absolute;
+  left: -60px;
+}
+
+.welcome-section h1::after {
+  content: '⚡';
+  position: absolute;
+  right: -60px;
+}
+
+.instructions-card {
+  background: linear-gradient(145deg, #16213e 0%, #1a1a2e 100%);
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 20px;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  padding: 2.5rem;
+  margin-top: 2rem;
+  transition: all 0.3s ease;
+  animation: slideUp 0.8s ease-out;
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+.instructions-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: rgba(0, 212, 255, 0.6);
+  box-shadow: 
+    0 12px 40px rgba(0, 212, 255, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.instructions-card h2 {
+  color: #00d4ff;
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.instructions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.instructions-list li {
+  display: flex;
+  align-items: center;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1rem;
+  background: rgba(0, 212, 255, 0.05);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-left: 4px solid #00d4ff;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  animation: fadeIn 0.5s ease-out;
+  animation-fill-mode: both;
+  position: relative;
+  overflow: hidden;
+}
+
+.instructions-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, rgba(0, 212, 255, 0.2), transparent);
+  transition: width 0.3s ease;
+}
+
+.instructions-list li:nth-child(1) { animation-delay: 0.1s; }
+.instructions-list li:nth-child(2) { animation-delay: 0.2s; }
+.instructions-list li:nth-child(3) { animation-delay: 0.3s; }
+.instructions-list li:nth-child(4) { animation-delay: 0.4s; }
+
+.instructions-list li:hover {
+  transform: translateX(10px);
+  background: rgba(0, 212, 255, 0.1);
+  border-left-width: 6px;
+  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+.instructions-list li:hover::before {
+  width: 100%;
+}
+
+.instructions-list li i {
+  margin-right: 1.5rem;
+  color: #00d4ff;
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.8);
+}
+
+.start-quiz-btn {
+  margin-top: 2.5rem;
+  padding: 1.2rem 3.5rem;
+  font-size: 1.3rem;
+  background: linear-gradient(135deg, #00d4ff 0%, #ff6b35 100%);
+  color: #0f0f1e;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  animation: fadeIn 0.5s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: both;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 
+    0 0 20px rgba(0, 212, 255, 0.5),
+    0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.start-quiz-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 
+    0 0 25px rgba(0, 212, 255, 0.7),
+    0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.start-quiz-btn i {
+  font-size: 1.6rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .welcome-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .instructions-card {
+    padding: 1.5rem;
+  }
+
+  .instructions-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .instructions-list li {
+    font-size: 1rem;
+  }
+
+  .start-quiz-btn {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+} 
